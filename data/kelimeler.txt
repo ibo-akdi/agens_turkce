@@ -1,0 +1,66 @@
+============================================================
+ MORFOLOJIK ANALİZ SONUÇLARI
+ Oluşturulma: Otomatik Pipeline
+============================================================
+
+Kelime               | Kök             | Ekler                | Yapı         | Köken       
+-------------------------------------------------------------------------------------
+mutfağı              | mutfak          | -ı                   | türemiş      | Arapça      
+mutfak               | mutfak          |                      | basit        | Arapça      
+balkan               | balkan          |                      | basit        | Türkçe      
+anadolu              | anadolu         |                      | basit        | Yunanca     
+karadeniz            | karadeniz       |                      | basit        | Türkçe      
+güneydoğu            | güneydoğu       |                      | basit        | Türkçe      
+yöre                 | yöre            |                      | basit        | Türkçe      
+yemek                | ye              | -mek                 | türemiş      | Türkçe      
+hazne                | hazne           |                      | basit        | Arapça      
+lezzet               | lezzet          |                      | basit        | Arapça      
+biçim                | biçim           |                      | basit        | Türkçe      
+gün                  | gün             |                      | basit        | Türkçe      
+kutlama              | kutla           | -ma                  | türemiş      | Türkçe      
+tören                | tören           |                      | basit        | Moğolca     
+anlam                | anla            | -m                   | türemiş      | Türkçe      
+kutsallık            | kutsal          | -lık                 | türemiş      | Türkçe      
+çeşit                | çeşit           |                      | basit        | Arapça      
+zengin               | zengin          |                      | basit        | Türkçe      
+etkile               | etki            | -le                  | türemiş      | Türkçe      
+etkilen              | etki            | -len                 | türemiş      | Türkçe      
+tıp                  | tıp             |                      | basit        | Arapça      
+hastaya              | hasta           | -ya                  | türemiş      | Arapça      
+teşhis               | teşhis          |                      | basit        | Arapça      
+prognoz              | prognoz         |                      | basit        | Fransızca   
+önleme               | önle            | -me                  | türemiş      | Türkçe      
+tedavi               | tedavi          |                      | basit        | Arapça      
+yaralanma            | yarala          | -nma                 | türemiş      | Türkçe      
+hastalıklar          | hasta           | -lık,-lar            | türemiş      | Arapça      
+palyasyon            | palyasyon       |                      | basit        | İngilizce   
+yönetme              | yönet           | -me                  | türemiş      | Türkçe      
+sağlığı              | sağlık          | -ı                   | türemiş      | Türkçe      
+geliştirme           | geliştir        | -me                  | türemiş      | Türkçe      
+bilimi               | bilim           | -i                   | türemiş      | Arapça      
+uygulaması           | uygulama        | -sı                  | türemiş      | Türkçe      
+sağlık               | sağlık          |                      | basit        | Türkçe      
+önlenmesi            | önle            | -nme,-si             | türemiş      | Türkçe      
+korumak              | koru            | -mak                 | türemiş      | Türkçe      
+iyileştirmek         | iyileştir       | -mek                 | türemiş      | Türkçe      
+araştırmaları        | araştır         | -ma,-ları            | türemiş      | Arapça      
+genetiği             | genetik         | -i                   | türemiş      | Fransızca   
+gök                  | gök             |                      | basit        | Türkçe      
+cisimlerinin         | cisim           | -ler,-i,-n           | türemiş      | Arapça      
+kökenlerini          | köken           | -ler,-i,-n           | türemiş      | Türkçe      
+evrimlerini          | evrim           | -ler,-i,-n           | türemiş      | Fransızca   
+fiziksel             | fizik           | -sel                 | türemiş      | Yunanca     
+kimyasal             | kimya           | -sal                 | türemiş      | Arapça      
+özelliklerini        | özellik         | -ler,-i,-n           | türemiş      | Türkçe      
+açıklamaya           | açıkla          | -ma,-ya              | türemiş      | Türkçe      
+doğa                 | doğa            |                      | basit        | Türkçe      
+dalıdır              | dal             | -ı,-dır              | türemiş      | Türkçe      
+mekaniği             | mekanik         | -i                   | türemiş      | Yunanca     
+yörüngesel           | yörünge         | -sel                 | türemiş      | Türkçe      
+cisimleri            | cisim           | -ler,-i              | türemiş      | Arapça      
+atmosferinin         | atmosfer        | +in                  | isim + iyelik eki | Yunanca     
+gerçekleşen          | gerçekleş       | -en                  | türemiş      | Türkçe      
+yıldızlar            | yıldız          | -lar                 | türemiş      | Türkçe      
+gezegenler           | gezegen         | -ler                 | türemiş      | Arapça      
+kuyrukluyıldızlar    | kuyrukluyıldız  | -lar                 | türemiş      | Türkçe      
+kutup                | kutup           |                      | basit        | Türkçe      

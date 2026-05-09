@@ -1,0 +1,39 @@
+TURKCE NLP COK-AJANLI SISTEMI (MULTI-AGENT SYSTEM) 
+PROJE DETAYLI ANLATIM DOKUMANI
+
+Saygideger Hocam,
+
+Bu proje, Turkce dil yapisini ve kelime uretim kurallarini simule etmek amaciyla gelistirilmis tam otonom bir "Coklu Ajan (Multi-Agent)" yapay zeka boru hattidir. Sistem, geleneksel sabit verisetleri ile calismak yerine, dogrudan Wikipedia uzerinden gercek zamanli veriler ceker ve Groq LLM (Buyuk Dil Modeli) API'sini kullanarak bu verileri dilbilimsel bir analize tabi tutar.
+
+Sistemin temel amaci, Turkcenin sondan eklemeli (agglutinative) yapisini yapay zekaya ogretmek ve ogrenilen bu morfolojik kaliplari kullanarak yepyeni uydurma kelimeler icat etmek YERINE, TDK kurallarina yuzde yuz uygun, Turkcede gercekten karsiligi olan, mantikli ve dogru kelimeler uretmektir. Hicbir sekilde uydurma kelime uretimine izin verilmez.
+
+Proje mimarisi birbirini tetikleyen 8 farkli otonom ajandan (agent) olusmaktadir. Asagida sistemin isleyis sirasi ve her bir ajanin gorevi detaylandirilmistir:
+
+1. NAVIGATION AGENT (Yonlendirme Ajani)
+Sistemin ilk asamasidir. Turkce Wikipedia (tr.wikipedia.org) API sunucularina baglanir. Onceden belirlenmis veya rastgele secilmis bir konuda (Mimarlik, Astronomi, Biyoloji vb.) arama yapar. Buldugu en alakali makalenin ham metnini (HTML etiketlerinden arindirilmis olarak) sisteme indirir. 
+
+2. EXTRACTION AGENT (Cikarma Ajani)
+Wikipedia'dan indirilen metin cok uzun veya karmasik olabileceginden, bu ajan devreye girerek metni duzenli ifadeler (Regex) ile tarar. Ozel isimleri, sayilari ve yabanci kelimeleri eler. Sadece gercek Turkce kelime adaylarini secer ve bu listeyi LLM (Dil Modeli) yardimiyla daha da rafine ederek uzerinde calisilacak kelime listesini cikarir.
+
+3. MORPHOLOGY AGENT (Morfoloji Ajani)
+Sistemin dilbilgisel analiz asamasidir. Elde edilen kelimeleri KOK ve EKLER olarak parcalarina ayirir. Ayni zamanda kelimenin yapisini (Basit, Turemis, Birlesik) ve etimolojik kokenini (Turkce, Arapca, Fransizca vb.) tespit eder.
+
+4. QUALITY CONTROL AGENT (Kalite Kontrol Ajani)
+Morfolojik analizin dogrulugunu test eden kontrol mekanizmasidir. Ek siralamasinda (Ornegin; once yapim eki, sonra cekim eki gelmesi kurali) veya unlu uyumlarinda bir mantik hatasi olup olmadigini denetler. Eger bir onceki ajanin analizinde hata tespit ederse, bu hatayi otomatik olarak kendisi duzeltir.
+
+5. PATTERN LEARNING AGENT (Kalip Ogrenme Ajani)
+Sistemin "Ogrenme" asamasidir. Dogrulanmis morfolojik analizleri inceleyerek matematiksel ek kaliplari cikarir. Ornegin: "KOK + lIk" ekinin yer/arac/durum bildirdigi sekilde semantik (anlamsal) kural formulleri olusturur.
+
+6. WORD GENERATION AGENT (Kelime Uretim Ajani)
+En kritik asamalardan birisidir. Ogrenilen bu anlamsal ek kaliplarini kullanarak sistemin hafizasindaki koklere uygun yeni ekler ekler. Burada kesin bir kural vardir: Sistem asla rastgele ve anlamsiz uydurma kelimeler uretemez. Unlu/unsuz yumu ve TDK ekleme sirasi kurallarina uygun, gercekte var olabilecek yapida anlamli yeni turemis kelimeler kurgular.
+
+7. STORAGE AGENT (Depolama Ajani)
+Gecici bellekte (RAM) islenen butun bu surecleri kalici hafizaya (Diske) aktarir. Elde edilen analizleri ve "Data" klasoru icerisine metin belgeleri olarak kaydeder. Ustelik sistemi her calistirdigimizda onceki verileri silmeden uzerine ekleyerek (Append mantigi ile) sentetik kelime veritabanini surekli genisletir.
+
+8. SENTENCE GENERATION AGENT (Cumle Uretim Ajani)
+Turetilen yeni kelimelerin sadece kelime bazinda kalmamasi, ayni zamanda baglam icinde dogru kullanilabilirliginin de kanitlanmasi icin devreye girer. Yaratilan bu yeni kelimeleri secilen Wikipedia makalesinin ana konusuna gore bir kompozisyona dondurur. Once bagimsiz cumleler, ardindan anlamsal butunlugu olan bir paragraf sentezler. Elde edilen bu dogal metin de yine Storage Agent tarafindan kayit altina alinir.
+
+SONUC VE HEDEF:
+Bu boru hatti, Natural Language Processing (NLP - Dogal Dil Isleme) alaninda Turkcenin sondan eklemeli yapisinin Buyuk Dil Modelleri (LLM) tarafindan otonom olarak nasil modellenip genisletilebilecegini gosteren modern bir ornektir.
+
+Saygilarimla bilgilerinize sunarim.

@@ -1,0 +1,93 @@
+============================================================
+ ÜRETİLEN YENİ KELİMELER
+ Oluşturulma: Otomatik Pipeline
+============================================================
+
+Kelime                    | Kök             | Ekler                     | Açıklama
+------------------------------------------------------------------------------------------
+mutfaklık                 | mutfak          | + -lık                    | %96.67 | mutfak işleriyle uğraşan kimse
+balkanlı                  | balkan          | + -lı                     | %98.33 | balkanlara ait
+anadoluluk                | anadolu         | + -luk                    | %96.67 | anadoluya ait olma durumu
+karadenizlik              | karadeniz       | + -lik                    | %98.33 | karadenize ait
+güneydoğulu               | güneydoğu       | + -lu                     | %98.33 | güneydoğuya ait
+yörelilik                 | yöre            | + -lilik                  | %96.67 | yöreye ait olma durumu
+yeleme                    | ye              | + -me                     | %93.33 | yeme işlemi
+hazinelik                 | hazne           | + -lik                    | %95    | hazine işleriyle uğraşan kimse
+lezzetlenme               | lezzet          | + -lenme                  | %93.33 | lezzetlenme durumu
+biçimlenme                | biçim           | + -lenme                  | %95    | biçimlenme durumu
+günlük                    | gün             | + -lük                    | %98.33 | günlük işlerle uğraşan kimse
+törenlik                  | tören           | + -lik                    | %96.67 | törene ait
+anlaşılma                 | anla            | + -şılma                  | %95    | anlaşılma durumu
+kutsallık                 | kutsal          | + -lık                    | %98.33 | kutsallık durumu
+çeşitlilik                | çeşit           | + -lilik                  | %98.33 | çeşitlilik durumu
+zenginleşme               | zengin          | + -leşme                  | %96.67 | zenginleşme durumu
+etkileşim                 | etki            | + -leşim                  | %98.33 | etkileşim durumu
+mutfaklık                 | mutfak          | + -lık                    | %96.67 | mutfak işleriyle uğraşan kimse
+balkanlı                  | balkan          | + -lı                     | %98.33 | balkanlara ait
+anadoluluk                | anadolu         | + -luk                    | %96.67 | anadoluya ait olma durumu
+karadenizlik              | karadeniz       | + -lik                    | %98.33 | karadenize ait
+güneydoğulu               | güneydoğu       | + -lu                     | %98.33 | güneydoğuya ait
+yörelilik                 | yöre            | + -lilik                  | %96.67 | yöreye ait olma durumu
+yeleme                    | ye              | + -me                     | %93.33 | yeme işlemi
+hazinelik                 | hazne           | + -lik                    | %95    | hazine işleriyle uğraşan kimse
+lezzetlenme               | lezzet          | + -lenme                  | %93.33 | lezzetlenme durumu
+biçimlenme                | biçim           | + -lenme                  | %95    | biçimlenme durumu
+günlük                    | gün             | + -lük                    | %98.33 | günlük işlerle uğraşan kimse
+törenlik                  | tören           | + -lik                    | %96.67 | törene ait
+anlaşılma                 | anla            | + -şılma                  | %95    | anlaşılma durumu
+kutsallık                 | kutsal          | + -lık                    | %98.33 | kutsallık durumu
+çeşitlilik                | çeşit           | + -lilik                  | %98.33 | çeşitlilik durumu
+zenginleşme               | zengin          | + -leşme                  | %96.67 | zenginleşme durumu
+etkileşim                 | etki            | + -leşim                  | %98.33 | etkileşim durumu
+tıpçı                     | tıp             | -çı                       | %96.67 | tıpla ilgili olan kişi
+hastalıksız               | hasta           | -lık + -sız               | %98.33 | hastalık bulunmayan
+teşhislik                 | teşhis          | -lik                      | %93.33 | teşhis yapmak işi
+prognozcu                 | prognoz         | -cu                       | %95    | prognoz yapan kişi
+önlemci                   | önle            | -m + -ci                  | %98.33 | önlem yapan kişi
+yaralanma                 | yarala          | -nma                      | %98.33 | yaralanmak işi
+palyasyoncu               | palyasyon       | -cu                       | %93.33 | palyasyon yapan kişi
+yönetimsiz                | yönet           | -im + -siz                | %96.67 | yönetim bulunmayan
+sağlıksız                 | sağlık          | -sız                      | %98.33 | sağlıksız olan
+geliştirmek               | geliştir        | -mek                      | %98.33 | daha iyi hale getirmek
+bilimlik                  | bilim           | -lik                      | %93.33 | bilim ile ilgili olan şey
+uygulamacı                | uygulama        | -cı                       | %96.67 | uygulama yapan kişi
+koruyucu                  | koru            | -yu + -cu                 | %98.33 | koruma yapan kişi
+iyileştirme               | iyileştir       | -me                       | %96.67 | iyileştirmek işi
+araştırmacı               | araştır         | -cı                       | %98.33 | araştırma yapan kişi
+genetikçi                 | genetik         | -çi                       | %96.67 | genetik ile ilgili olan kişi
+tıpçı                     | tıp             | -çı                       | %96.67 | tıpla ilgili olan kişi
+hastalıksız               | hasta           | -lık + -sız               | %98.33 | hastalık bulunmayan
+teşhislik                 | teşhis          | -lik                      | %93.33 | teşhis yapmak işi
+prognozcu                 | prognoz         | -cu                       | %95    | prognoz yapan kişi
+önlemci                   | önle            | -m + -ci                  | %98.33 | önlem yapan kişi
+yaralanma                 | yarala          | -nma                      | %98.33 | yaralanmak işi
+palyasyoncu               | palyasyon       | -cu                       | %93.33 | palyasyon yapan kişi
+yönetimsiz                | yönet           | -im + -siz                | %96.67 | yönetim bulunmayan
+sağlıksız                 | sağlık          | -sız                      | %98.33 | sağlıksız olan
+geliştirmek               | geliştir        | -mek                      | %98.33 | daha iyi hale getirmek
+bilimlik                  | bilim           | -lik                      | %93.33 | bilim ile ilgili olan şey
+uygulamacı                | uygulama        | -cı                       | %96.67 | uygulama yapan kişi
+koruyucu                  | koru            | -yu + -cu                 | %98.33 | koruma yapan kişi
+iyileştirme               | iyileştir       | -me                       | %96.67 | iyileştirmek işi
+araştırmacı               | araştır         | -cı                       | %98.33 | araştırma yapan kişi
+genetikçi                 | genetik         | -çi                       | %96.67 | genetik ile ilgili olan kişi
+fiziksel                  | fizik           | -sel                      | %100   | fizikle ilgili
+kimyasal                  | kimya           | -sal                      | %100   | kimyayla ilgili
+yörüngesel                | yörünge         | -sel                      | %100   | yörüngeyle ilgili
+atmosferin                | atmosfer        | -in                       | %100   | atmosferin sahibi
+cisimlerin                | cisim           | -ler + -in                | %100   | cisimlerin sahibi
+gerçekleşen               | gerçekleş       | -en                       | %100   | gerçekleşen olay
+dalında                   | dal             | -ın + -da                 | %100   | dalında bulunan
+mekanikle                 | mekanik         | -le                       | %100   | mekaniğiyle ilgili
+doğaya                    | doğa            | -ya                       | %100   | doğaya yönelik
+gezegenler                | gezegen         | -ler                      | %100   | gezegenlerin tümü
+fiziksel                  | fizik           | -sel                      | %100   | fizikle ilgili
+kimyasal                  | kimya           | -sal                      | %100   | kimyayla ilgili
+yörüngesel                | yörünge         | -sel                      | %100   | yörüngeyle ilgili
+atmosferin                | atmosfer        | -in                       | %100   | atmosferin sahibi
+cisimlerin                | cisim           | -ler + -in                | %100   | cisimlerin sahibi
+gerçekleşen               | gerçekleş       | -en                       | %100   | gerçekleşen olay
+dalında                   | dal             | -ın + -da                 | %100   | dalında bulunan
+mekanikle                 | mekanik         | -le                       | %100   | mekaniğiyle ilgili
+doğaya                    | doğa            | -ya                       | %100   | doğaya yönelik
+gezegenler                | gezegen         | -ler                      | %100   | gezegenlerin tümü
